@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "lab2\\x64\\Debug\\Polygon.obj",
+            "outputs": [
+                "lab2\\x64\\Debug\\Polygon.cpp.obj.dt.module.json",
+                "lab2\\x64\\Debug\\Polygon.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

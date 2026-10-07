@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "lab2\\x64\\Debug\\Vector2D.obj",
+            "outputs": [
+                "lab2\\x64\\Debug\\Vector2D.h.obj.dt.module.json",
+                "lab2\\x64\\Debug\\Vector2D.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
