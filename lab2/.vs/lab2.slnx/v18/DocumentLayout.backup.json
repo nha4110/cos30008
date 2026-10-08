@@ -1,25 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\",
+  "WorkspaceRootPath": "D:\\COS30008\\cos30008\\lab2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Polygon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|solutionrelative:Polygon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Vector2D.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|solutionrelative:Vector2D.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Polygon.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|D:\\COS30008\\cos30008\\lab2\\Polygon.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|solutionrelative:Polygon.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Vector2D.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|D:\\COS30008\\cos30008\\lab2\\Polygon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|solutionrelative:Polygon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|D:\\COS30008\\cos30008\\lab2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|D:\\COS30008\\cos30008\\lab2\\Vector2D.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{FCA551CF-CFB0-4571-8776-1CA3C445EBA5}|lab2.vcxproj|solutionrelative:Vector2D.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -30,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,12 +34,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Polygon.cpp",
-              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Polygon.cpp",
+              "DocumentMoniker": "D:\\COS30008\\cos30008\\lab2\\Polygon.cpp",
               "RelativeDocumentMoniker": "Polygon.cpp",
-              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Polygon.cpp*",
-              "RelativeToolTip": "Polygon.cpp*",
+              "ToolTip": "D:\\COS30008\\cos30008\\lab2\\Polygon.cpp",
+              "RelativeToolTip": "Polygon.cpp",
               "ViewState": "AgIAABcAAAAAAAAAAADwvx8AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-09-28T08:15:37.878Z",
@@ -51,55 +47,40 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Polygon.h",
-              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Polygon.h",
+              "DocumentMoniker": "D:\\COS30008\\cos30008\\lab2\\Polygon.h",
               "RelativeDocumentMoniker": "Polygon.h",
-              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Polygon.h",
+              "ToolTip": "D:\\COS30008\\cos30008\\lab2\\Polygon.h",
               "RelativeToolTip": "Polygon.h",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-09-28T08:07:54.531Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Vector2D.cpp",
-              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Vector2D.cpp",
-              "RelativeDocumentMoniker": "Vector2D.cpp",
-              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Vector2D.cpp",
-              "RelativeToolTip": "Vector2D.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-09-21T09:30:35.68Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "main.cpp",
-              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\main.cpp",
+              "DocumentMoniker": "D:\\COS30008\\cos30008\\lab2\\main.cpp",
               "RelativeDocumentMoniker": "main.cpp",
-              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\main.cpp",
+              "ToolTip": "D:\\COS30008\\cos30008\\lab2\\main.cpp",
               "RelativeToolTip": "main.cpp",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-09-21T09:30:00.385Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-21T09:30:00.385Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Vector2D.h",
-              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Vector2D.h",
-              "RelativeDocumentMoniker": "Vector2D.h",
-              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\lab2\\Vector2D.h",
-              "RelativeToolTip": "Vector2D.h",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB0AAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-09-21T09:29:19.964Z",
-              "EditorCaption": ""
+              "DocumentIndex": 3,
+              "Title": "Vector2D.cpp",
+              "DocumentMoniker": "D:\\COS30008\\cos30008\\lab2\\Vector2D.cpp",
+              "RelativeDocumentMoniker": "Vector2D.cpp",
+              "ToolTip": "D:\\COS30008\\cos30008\\lab2\\Vector2D.cpp",
+              "RelativeToolTip": "Vector2D.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-09-21T09:30:35.68Z"
             }
           ]
         }

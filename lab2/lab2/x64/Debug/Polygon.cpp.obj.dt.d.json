@@ -1,11 +1,11 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "d:\\swinburne-studycos major\\cos30008 part 2\\lab2\\polygon.cpp",
+        "Source": "d:\\cos30008\\cos30008\\lab2\\polygon.cpp",
         "ProvidedModule": "",
         "Includes": [
-            "d:\\swinburne-studycos major\\cos30008 part 2\\lab2\\polygon.h",
-            "d:\\swinburne-studycos major\\cos30008 part 2\\lab2\\vector2d.h",
+            "d:\\cos30008\\cos30008\\lab2\\polygon.h",
+            "d:\\cos30008\\cos30008\\lab2\\vector2d.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\iostream",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\yvals_core.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\vcruntime.h",

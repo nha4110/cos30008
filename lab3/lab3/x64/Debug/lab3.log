@@ -1,0 +1,5 @@
+﻿  lab3.cpp
+  Polynomial.cpp
+  Generating Code...
+D:\COS30008\cos30008\lab3\Polynomial.cpp(29,1): error C4716: 'operator<<': must return a value
+D:\COS30008\cos30008\lab3\Polynomial.cpp(24,1): error C4716: 'operator>>': must return a value
