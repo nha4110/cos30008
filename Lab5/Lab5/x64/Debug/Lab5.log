@@ -1,0 +1,7 @@
+﻿  DataWrapper.cpp
+D:\Swinburne-studyCOS major\COS30008 part 2\cos30008\Lab5\DataWrapper.cpp(30,5): error C2561: 'DataWrapper::operator []': function must return a value
+      D:\Swinburne-studyCOS major\COS30008 part 2\cos30008\Lab5\DataWrapper.cpp(27,29):
+      see declaration of 'DataWrapper::operator []'
+  
+  Main.cpp
+  Generating Code...
