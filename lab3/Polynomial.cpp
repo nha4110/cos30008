@@ -1,8 +1,7 @@
 #include "Polynomial.h"
 
-
-
-
+#include <iostream>
+#include <istream>
 
 Polynomial::Polynomial()
 {
@@ -22,13 +21,20 @@ bool Polynomial::operator==(const Polynomial& aRHS) const
 	return false;
 }
 
-std::istream& operator>>(std::istream&, Polynomial&)
+std::istream& operator>>(std::istream& aInput, Polynomial& aObject)
 {
 	// TODO: insert return statement here
+	aInput >> aObject.fDegree;
 
+	for (int i = aObject.fDegree; i >= 0 ; i--) {
+		aInput >> aObject.fCoeffs[i];
+	}
+	return aInput;
 }
 
-std::ostream& operator<<(std::ostream&, const Polynomial&)
+std::ostream& operator<<(std::ostream& aInput, const Polynomial& aObject)
 {
 	// TODO: insert return statement here
+
+	return 0;
 }
