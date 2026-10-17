@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ProblemSet1\\x64\\Debug\\BernsteinBasisPolynomial.obj",
+            "outputs": [
+                "ProblemSet1\\x64\\Debug\\BernsteinBasisPolynomial.h.obj.dt.module.json",
+                "ProblemSet1\\x64\\Debug\\BernsteinBasisPolynomial.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

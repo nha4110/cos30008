@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ProblemSet1\\x64\\Debug\\BersteinBasisPolynomial.obj",
+            "outputs": [
+                "ProblemSet1\\x64\\Debug\\BersteinBasisPolynomial.cpp.obj.dt.module.json",
+                "ProblemSet1\\x64\\Debug\\BersteinBasisPolynomial.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
