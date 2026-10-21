@@ -5,9 +5,9 @@
 #include <iostream>
 #include <fstream>
 #define P1
-//#define P2
-//#define P3
-//#define P4
+#define P2
+#define P3
+#define P4
 #include "DataWrapper.h"
 using namespace std;
 
@@ -23,17 +23,13 @@ int main(int argc, char* argv[])
 #ifdef P1
 	DataWrapper lData;
 
-	ifstream file("data.txt");
-	if (file.is_open()) {
-		cout << "file exists" << endl;
-	}
-	else cout << "no file" << endl;
-	
 	if (!lData.load(argv[1]))
 	{
 		cerr << "Cannot load data file " << argv[1] << endl;
+
 		return 2;
 	}
+
 	cout << "Data loaded." << endl;
 #endif
 
@@ -48,9 +44,10 @@ int main(int argc, char* argv[])
 #endif
 #ifdef P3
 	cout << "Using lambda with identity mapping logic: " << endl;
-	auto lIdentityMapper = [&lData](size_t aIndex) throw(out_of_range) -> const char
+	auto lIdentityMapper = [&lData](size_t aIndex) throw(out_of_range) -> size_t
 		{
-			// Implementation
+
+			return lData[aIndex].getAsChar();
 		};
 	for (size_t i = 0; i < lData.size(); i++)
 	{
@@ -63,7 +60,7 @@ int main(int argc, char* argv[])
 	cout << "Using lambda with ordered mapping logic: " << endl;
 	auto lOrderedMapper = [&lData](size_t aIndex) throw(out_of_range) -> const char
 		{
-			// Implementation
+			return lData[lData[aIndex].fIndex].getAsChar();
 		};
 	for (size_t i = 0; i < lData.size(); i++)
 	{

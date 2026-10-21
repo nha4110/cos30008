@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CBFB480-0728-41CF-AAB8-8102783408EF}|Lab6.vcxproj|D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequence.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5CBFB480-0728-41CF-AAB8-8102783408EF}|Lab6.vcxproj|solutionrelative:FibonacciSequence.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CBFB480-0728-41CF-AAB8-8102783408EF}|Lab6.vcxproj|D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequenceIterator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5CBFB480-0728-41CF-AAB8-8102783408EF}|Lab6.vcxproj|solutionrelative:FibonacciSequenceIterator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CBFB480-0728-41CF-AAB8-8102783408EF}|Lab6.vcxproj|D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequenceIterator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5CBFB480-0728-41CF-AAB8-8102783408EF}|Lab6.vcxproj|solutionrelative:FibonacciSequenceIterator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CBFB480-0728-41CF-AAB8-8102783408EF}|Lab6.vcxproj|D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5CBFB480-0728-41CF-AAB8-8102783408EF}|Lab6.vcxproj|solutionrelative:Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CBFB480-0728-41CF-AAB8-8102783408EF}|Lab6.vcxproj|D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequence.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5CBFB480-0728-41CF-AAB8-8102783408EF}|Lab6.vcxproj|solutionrelative:FibonacciSequence.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FibonacciSequence.cpp",
+              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequence.cpp",
+              "RelativeDocumentMoniker": "FibonacciSequence.cpp",
+              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequence.cpp",
+              "RelativeToolTip": "FibonacciSequence.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-10-19T09:38:41.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FibonacciSequence.h",
+              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequence.h",
+              "RelativeDocumentMoniker": "FibonacciSequence.h",
+              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequence.h",
+              "RelativeToolTip": "FibonacciSequence.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-10-19T09:37:12.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FibonacciSequenceIterator.cpp",
+              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequenceIterator.cpp",
+              "RelativeDocumentMoniker": "FibonacciSequenceIterator.cpp",
+              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequenceIterator.cpp",
+              "RelativeToolTip": "FibonacciSequenceIterator.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-10-19T09:37:29.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FibonacciSequenceIterator.h",
+              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequenceIterator.h",
+              "RelativeDocumentMoniker": "FibonacciSequenceIterator.h",
+              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\FibonacciSequenceIterator.h",
+              "RelativeToolTip": "FibonacciSequenceIterator.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-10-19T09:36:56.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\Main.cpp",
+              "RelativeDocumentMoniker": "Main.cpp",
+              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\Lab6\\Main.cpp",
+              "RelativeToolTip": "Main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-10-19T09:32:17.074Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
