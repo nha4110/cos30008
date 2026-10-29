@@ -41,14 +41,16 @@ void FibonacciSequence::reset()
 	fCurrent = 1;
 }
 
-//FibonacciSequenceIterator FibonacciSequence::begin() const
-//{
-	//return FibonacciSequenceIterator(*this, 0);
 
-//}
 
-//FibonacciSequenceIterator FibonacciSequence::end() const
-//{
-	//return FibonacciSequenceIterator(*this, fLimit);
-//}
+FibonacciSequenceIterator FibonacciSequence::begin() const
+{
+	return FibonacciSequenceIterator(*this, 0);
+
+}
+
+FibonacciSequenceIterator FibonacciSequence::end() const
+{
+	return FibonacciSequenceIterator(*this, fLimit);
+}
 

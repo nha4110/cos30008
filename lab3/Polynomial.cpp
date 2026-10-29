@@ -15,9 +15,9 @@ Polynomial Polynomial::operator*(const Polynomial& aRHS) const
 {
 	Polynomial result;
 	result.fDegree = fDegree + aRHS.fDegree;
-	for (int i = 0; i < fCoeffs; i++) {
-		for (int j = 0; j < aRHS.fCoeffs; j++) {
-			result.fDegree = fCoeffs[i] * aRHS.fCoeffs[j];
+	for (int i = 0; i <= fDegree; i++) {
+		for (int j = 0; j <= aRHS.fDegree; j++) {
+			result.fCoeffs[i + j] += fCoeffs[i] * aRHS.fCoeffs[j];
 		}
 	}
 	return Polynomial();

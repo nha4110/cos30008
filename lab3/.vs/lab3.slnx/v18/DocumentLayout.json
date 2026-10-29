@@ -22,8 +22,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -32,22 +36,10 @@
               "RelativeDocumentMoniker": "Polynomial.cpp",
               "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\lab3\\Polynomial.cpp",
               "RelativeToolTip": "Polynomial.cpp",
-              "ViewState": "AgIAABoAAAAAAAAAAAAAABUAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwC8AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-10-08T13:25:50.378Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Polynomial.h",
-              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\lab3\\Polynomial.h",
-              "RelativeDocumentMoniker": "Polynomial.h",
-              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\lab3\\Polynomial.h",
-              "RelativeToolTip": "Polynomial.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-10-08T13:18:12.348Z"
             },
             {
               "$type": "Document",
@@ -57,9 +49,29 @@
               "RelativeDocumentMoniker": "Main.cpp",
               "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\lab3\\Main.cpp",
               "RelativeToolTip": "Main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-10-08T13:07:44.921Z"
+              "WhenOpened": "2026-10-08T13:07:44.921Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Polynomial.h",
+              "DocumentMoniker": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\lab3\\Polynomial.h",
+              "RelativeDocumentMoniker": "Polynomial.h",
+              "ToolTip": "D:\\Swinburne-studyCOS major\\COS30008 part 2\\cos30008\\lab3\\Polynomial.h",
+              "RelativeToolTip": "Polynomial.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-10-08T13:18:12.348Z",
+              "EditorCaption": ""
             }
           ]
         }

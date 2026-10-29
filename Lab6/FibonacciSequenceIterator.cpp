@@ -2,12 +2,15 @@
 
 FibonacciSequenceIterator::FibonacciSequenceIterator(const FibonacciSequence& aSequenceObject, uint64_t aStart)
 {
-	aStart = 1;
+	fSequenceObject = aSequenceObject;
+	fIndex = aStart;
 
 }
 
 FibonacciSequenceIterator::FibonacciSequenceIterator(uint64_t aLimit, uint64_t aStart)
 {
+	fSequenceObject = FibonacciSequence(aLimit);
+	fIndex = aStart;
 }
 
 const uint64_t& FibonacciSequenceIterator::operator*() const
@@ -19,30 +22,38 @@ const uint64_t& FibonacciSequenceIterator::operator*() const
 FibonacciSequenceIterator& FibonacciSequenceIterator::operator++()
 {
 	// TODO: insert return statement here
+	fSequenceObject.advance();
+	fIndex++;
 	return *this;
 }
 
 FibonacciSequenceIterator FibonacciSequenceIterator::operator++(int)
 {
+	FibonacciSequenceIterator old = *this;
+	++(*this);
 	return FibonacciSequenceIterator();
 }
 
 bool FibonacciSequenceIterator::operator==(const FibonacciSequenceIterator& aOther) const
 {
-	return false;
+	return fIndex == aOther.fIndex;
 }
 
 bool FibonacciSequenceIterator::operator!=(const FibonacciSequenceIterator& aOther) const
 {
-	return false;
+	return !(*this == aOther);
 }
+
 
 FibonacciSequenceIterator FibonacciSequenceIterator::begin() const
 {
-	return FibonacciSequenceIterator();
+	return FibonacciSequenceIterator(fSequenceObject, 0);
 }
 
 FibonacciSequenceIterator FibonacciSequenceIterator::end() const
 {
-	return FibonacciSequenceIterator();
+	if (fSequenceObject.getLimit() == 0) {
+		return FibonacciSequenceIterator(fSequenceObject, 0);
+	}
+	return FibonacciSequenceIterator(fSequenceObject, fSequenceObject.getLimit() + 1);
 }

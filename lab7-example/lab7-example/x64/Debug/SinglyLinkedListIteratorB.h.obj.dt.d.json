@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\swinburne-studycos major\\cos30008 part 2\\cos30008\\lab7-example\\singlylinkedlistiteratorb.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "d:\\swinburne-studycos major\\cos30008 part 2\\cos30008\\lab7-example\\singlylinkedlisttemplate.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

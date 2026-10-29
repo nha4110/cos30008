@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "lab7-example\\x64\\Debug\\lab7-example.obj",
+            "outputs": [
+                "lab7-example\\x64\\Debug\\lab7-example.cpp.obj.dt.module.json",
+                "lab7-example\\x64\\Debug\\lab7-example.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

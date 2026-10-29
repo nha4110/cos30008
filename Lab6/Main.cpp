@@ -4,7 +4,7 @@
 #include <iostream>
 
 #define P1
-//#define P2
+#define P2
 
 #include "FibonacciSequence.h"
 #include "FibonacciSequenceIterator.h"

@@ -1,3 +1,7 @@
-﻿  Polynomial.cpp
-D:\COS30008\cos30008\lab3\Polynomial.cpp(28,9): error C2440: 'return': cannot convert from 'int' to 'std::istream &'
-D:\COS30008\cos30008\lab3\Polynomial.cpp(35,9): error C2440: 'return': cannot convert from 'int' to 'std::ostream &'
+﻿  Main.cpp
+  Polynomial.cpp
+D:\Swinburne-studyCOS major\COS30008 part 2\cos30008\lab3\Polynomial.cpp(42,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Swinburne-studyCOS major\COS30008 part 2\cos30008\lab3\Polynomial.cpp(53,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Generating Code...
+D:\Swinburne-studyCOS major\COS30008 part 2\cos30008\lab3\Polynomial.cpp(35,1): warning C4715: 'Polynomial::operator==': not all control paths return a value
+  lab3.vcxproj -> D:\Swinburne-studyCOS major\COS30008 part 2\cos30008\lab3\x64\Debug\lab3.exe
