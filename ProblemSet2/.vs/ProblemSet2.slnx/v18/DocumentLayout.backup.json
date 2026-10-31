@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\COS30008\\cos30008\\ProblemSet2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46D2670A-E34C-4025-A9FC-754D709D2607}|ProblemSet2.vcxproj|D:\\COS30008\\cos30008\\ProblemSet2\\Main_PS2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{46D2670A-E34C-4025-A9FC-754D709D2607}|ProblemSet2.vcxproj|solutionrelative:Main_PS2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main_PS2.cpp",
+              "DocumentMoniker": "D:\\COS30008\\cos30008\\ProblemSet2\\Main_PS2.cpp",
+              "RelativeDocumentMoniker": "Main_PS2.cpp",
+              "ToolTip": "D:\\COS30008\\cos30008\\ProblemSet2\\Main_PS2.cpp*",
+              "RelativeToolTip": "Main_PS2.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-10-29T13:31:52.982Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "d:\\swinburne-studycos major\\cos30008 part 2\\cos30008\\lab2\\main.cpp",
+        "Source": "d:\\cos30008\\cos30008\\lab2\\main.cpp",
         "ProvidedModule": "",
         "Includes": [
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\iostream",
@@ -128,8 +128,8 @@
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\clocale",
             "c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\locale.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\ostream",
-            "d:\\swinburne-studycos major\\cos30008 part 2\\cos30008\\lab2\\polygon.h",
-            "d:\\swinburne-studycos major\\cos30008 part 2\\cos30008\\lab2\\vector2d.h",
+            "d:\\cos30008\\cos30008\\lab2\\polygon.h",
+            "d:\\cos30008\\cos30008\\lab2\\vector2d.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\fstream",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\__msvc_filebuf.hpp"
         ],

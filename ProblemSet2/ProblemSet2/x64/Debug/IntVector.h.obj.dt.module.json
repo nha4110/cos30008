@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ProblemSet2\\x64\\Debug\\IntVector.obj",
+            "outputs": [
+                "ProblemSet2\\x64\\Debug\\IntVector.h.obj.dt.module.json",
+                "ProblemSet2\\x64\\Debug\\IntVector.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
