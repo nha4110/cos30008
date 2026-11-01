@@ -2,9 +2,9 @@
 #include <iostream>
 #include <stdexcept>
 using namespace std;
-//#define P1
-//#define P2
-//#define P3
+#define P1
+#define P2
+#define P3
 #ifdef P1
 #include "IntVector.h"
 void runP1()
@@ -62,10 +62,9 @@ void runP2()
 	}
 	cout << endl;
 	// Use a lambda expression here that orders integers in increasing order.
-	// The lambda expression does not capture any variables of throws any
-	exceptions.
+	// The lambda expression does not capture any variables of throws any exceptions.
 		// It has to return a bool value.
-		lVector.sort( /* lambda expression */);
+		lVector.sort( [](int aLeft, int aRight) { return aLeft <= aRight; } );
 	cout << "After sorting:" << endl;
 	for (size_t i = 0; i < lVector.size(); i++)
 	{
@@ -89,7 +88,7 @@ void runP3()
 	}
 	cout << endl;
 	// sort in decreasing order
-	lVector.sort();
+		lVector.sort();
 	cout << "After sorting:" << endl;
 	for (size_t i = 0; i < lVector.size(); i++)
 	{

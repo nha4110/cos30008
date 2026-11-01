@@ -14,6 +14,7 @@ private:
     
 public:
 
+
     // Constructor: copy argument array
     IntVector( const int aArrayOfIntegers[], size_t aNumberOfElements );
     

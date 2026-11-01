@@ -139,7 +139,10 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="IntVector.cpp" />
     <ClCompile Include="Main_PS2.cpp" />
+    <ClCompile Include="ShakerSortableIntVector.cpp" />
+    <ClCompile Include="SortableIntVector.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="IntVector.h" />

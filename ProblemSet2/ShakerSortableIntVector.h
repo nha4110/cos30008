@@ -14,3 +14,4 @@ public:
     void sort( Comparable aOrderFunction = [] (int aLeft, int aRight) { return aLeft <= aRight; } ) override;
 };
 
+

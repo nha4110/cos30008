@@ -18,6 +18,15 @@
     <ClCompile Include="Main_PS2.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="SortableIntVector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ShakerSortableIntVector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IntVector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="SortableIntVector.h">
