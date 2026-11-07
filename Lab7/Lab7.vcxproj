@@ -145,6 +145,9 @@
   <ItemGroup>
     <ClInclude Include="ofstream12.h" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="sample.lzw" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
