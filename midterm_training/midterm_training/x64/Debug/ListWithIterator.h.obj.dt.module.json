@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "midterm_training\\x64\\Debug\\ListWithIterator.obj",
+            "outputs": [
+                "midterm_training\\x64\\Debug\\ListWithIterator.h.obj.dt.module.json",
+                "midterm_training\\x64\\Debug\\ListWithIterator.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

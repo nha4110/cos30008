@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\cos30008\\cos30008\\midterm_training\\list.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "d:\\cos30008\\cos30008\\midterm_training\\list.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
