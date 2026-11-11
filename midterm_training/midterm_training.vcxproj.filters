@@ -24,12 +24,15 @@
     <ClCompile Include="LinkedList.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="CipherProcessor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="List.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="ListWithIterator.h">
+    <ClInclude Include="CipherProcessor.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
