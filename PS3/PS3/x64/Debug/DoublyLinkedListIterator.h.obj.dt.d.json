@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\cos30008\\cos30008\\ps3\\doublylinkedlistiterator.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "d:\\cos30008\\cos30008\\ps3\\doublylinkedlist.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
