@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="PS3.vcxproj" />
+  <Project Path="PS3.vcxproj" Id="140823ba-8732-4522-aa7a-158b9f8baf84" />
 </Solution>

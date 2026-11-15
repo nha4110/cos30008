@@ -89,7 +89,8 @@ public:
     
 	// P1
 
-    List();                                     // default constructor
+    List(); // default constructor.
+
 
 	bool empty() const;	                        // Is list empty?
 	size_t size() const;                		// list size
@@ -100,6 +101,7 @@ public:
     Iterator end() const;                       // return a forward end iterator
     Iterator rbegin() const;                    // return a backwards iterator
     Iterator rend() const;                      // return a backwards end iterator
+
 
 	// P2
 	
@@ -122,4 +124,200 @@ public:
     void push_front( T&& aElement );			// move push_front
     void push_back( T&& aElement );				// move push_back
 };
+// PB1
+template<typename T>
+inline List<T>::List()
+{
+    fCount = 0;
+    fRoot = nullptr;
+}
+
+template<typename T>
+inline bool List<T>::empty() const
+{
+    return fCount == 0;
+}
+
+template<typename T>
+inline size_t List<T>::size() const
+{
+    return fCount;
+}
+
+template<typename T>
+inline void List<T>::push_front(const T& aElement)
+{
+    Node* lNode = new Node(aElement);
+
+    if (fRoot == nullptr)
+    {
+        fRoot = lNode;
+    }
+    else
+    {
+        fRoot = &fRoot->push_front(*lNode);
+    }
+    fCount++;
+}
+
+template<typename T>
+inline typename List<T>::Iterator List<T>::begin() const
+{
+    return Iterator(fRoot).begin();
+}
+
+template<typename T>
+inline typename List<T>::Iterator List<T>::end() const
+{
+    return Iterator(fRoot).end();
+}
+
+template<typename T>
+inline typename List<T>::Iterator List<T>::rbegin() const
+{
+    return Iterator(fRoot).rbegin();
+}
+
+template<typename T>
+inline typename List<T>::Iterator List<T>::rend() const
+{
+    return Iterator(fRoot).rend();
+}
+// PB2
+template<typename T>
+inline void List<T>::push_back(const T& aElement)
+{
+	Node* lNode = new Node(aElement);
+	if (fRoot == nullptr)
+	{
+		fRoot = lNode;
+	}
+	else
+	{
+        const_cast<Node*>(&fRoot->getPrevious())->push_back(*lNode);
+	}
+	fCount++;
+}
+//PB3
+template<typename T>
+inline const T& List<T>::operator[](size_t aIndex) const
+{
+    if (aIndex >= fCount) throw std::out_of_range("Index out of bounds.");
+
+    Iterator iter = begin();
+
+    for (size_t i = 0; i < aIndex; i++) {
+        iter++;
+    }
+    return *iter;
+}
+// PB4
+template<typename T>
+inline List<T>::List(const List& aOtherList)
+{
+    fCount = aOtherList.fCount;
+	if (aOtherList.fRoot == nullptr)
+	{
+        fRoot = nullptr;
+	}
+	else
+	{
+		fRoot = new Node(**aOtherList.fRoot);
+		Node* currentNode = fRoot;
+		const Node* otherCurrentNode = &aOtherList.fRoot->getNext();
+		while (otherCurrentNode != aOtherList.fRoot)
+		{
+			Node* newNode = new Node(**otherCurrentNode);
+			currentNode->push_back(*newNode);
+			currentNode = newNode;
+			otherCurrentNode = &otherCurrentNode->getNext();
+		}
+	}
+}
+
+template<typename T>
+inline List<T>& List<T>::operator=(const List<T>& aOtherList)
+{
+    if (this != &aOtherList)
+    {
+        while (!empty())
+        {
+            remove(**fRoot);
+        }
+
+        for (const T& item : aOtherList)
+        {
+            push_back(item);
+        }
+    }
+
+    return *this;
+}
+// PB5
+
+template<typename T>
+inline List<T>::List(List&& aOtherList)
+{
+    fCount = aOtherList.fCount;
+    fRoot = aOtherList.fRoot;
+
+    aOtherList.fCount = 0;
+    aOtherList.fRoot = nullptr;
+}
+
+template<typename T>
+inline List<T>& List<T>::operator=(List<T>&& aOtherList)
+{
+    if (this != &aOtherList)
+    {
+        while (!empty())
+        {
+            remove(**fRoot);
+        }
+
+        fCount = aOtherList.fCount;
+        fRoot = aOtherList.fRoot;
+
+        aOtherList.fCount = 0;
+        aOtherList.fRoot = nullptr;
+    }
+
+    return *this;
+}
+
+template<typename T>
+inline void List<T>::push_front(T&& aElement)
+{
+    Node* lNode = new Node(std::move(aElement));
+
+    if (fRoot == nullptr)
+    {
+        fRoot = lNode;
+    }
+    else
+    {
+        fRoot = &fRoot->push_front(*lNode);
+    }
+
+    fCount++;
+}
+
+template<typename T>
+inline void List<T>::push_back(T&& aElement)
+{
+    Node* lNode = new Node(std::move(aElement));
+
+    if (fRoot == nullptr)
+    {
+        fRoot = lNode;
+    }
+    else
+    {
+        const_cast<Node*>(&fRoot->getPrevious())->push_back(*lNode);
+    }
+
+    fCount++;
+}
+
+
 
