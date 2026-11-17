@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "PS4\\x64\\Debug\\BinarySearchTree.obj",
+            "outputs": [
+                "PS4\\x64\\Debug\\BinarySearchTree.h.obj.dt.module.json",
+                "PS4\\x64\\Debug\\BinarySearchTree.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
