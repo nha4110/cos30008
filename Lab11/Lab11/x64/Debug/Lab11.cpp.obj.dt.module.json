@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Lab11\\x64\\Debug\\Lab11.obj",
+            "outputs": [
+                "Lab11\\x64\\Debug\\Lab11.cpp.obj.dt.module.json",
+                "Lab11\\x64\\Debug\\Lab11.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
